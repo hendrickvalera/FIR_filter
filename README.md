@@ -1,6 +1,7 @@
 # IIR and FIR_filter
 
-Simple high pass and low pass finite impulse response filter. EDIT: now added an infinite impulse response filter to go with it. Same functionality, just different filter processing
+Simple high pass and low pass finite impulse response filter. 
+EDIT: now added an infinite impulse response filter to go with it. Same functionality, just different filter processing
 
 A command-line tool that loads a WAV file, applies a linear-phase FIR filter, plots the frequency response, and saves the result.
 
